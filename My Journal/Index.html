@@ -3,36 +3,98 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Journal</title>
+    <meta name="description" content="My Journal, o seu site favotito de notícias do mundo geek, made by Scarlet_Gaabys">
+    <meta name="keywords" content="notícias geek, jogos, filme, terror, Review, cultura geek">
+    <meta name="author" content="Gabriela Glicério">
+    <meta property="og:image" content="img.Logo.png">
+    <link rel="stlylesheet" href="estilos.css">
+
+
+    <title>My Journal — Notícias Geek</title>
+ 
+    <link rel="icon" type="image/png" href="Logo.png">
+
+    <!-- SEO -->
+    <meta name="description" content="My Journal — suas notícias geeks favoritas sobre games, filmes, cultura pop e tecnologia.">
 </head>
 
 <body>
-    <header>
-      <h1> My Journal </h1>
-    </header>
 
-    <p> As suas noticias geeks favoritas</p>
+<header>
+    <h1>My Journal</h1>
+    <p class="subtitle">As suas notícias geeks favoritas</p>
+</header>
 
-    <nav>
-        #
-        #
-        <p>#Novos Jogos</a></p>
-    </nav>
+<nav>
+    <ul>
+        <li><a href="#">Gaming</a></li>
+        <li><a href="#">Filmes & Séries</a></li>
+        <li><a href="#">Indie</a></li>
+        <li><a href="#">Esports</a></li>
+        <li><a href="#">Tecnologia</a></li>
+    </ul>
+</nav>
 
-    <main>
+<main>
 
-        <section>
-            <h2> Sally Face 2 </h2>
-            <article>
-                <h3> Portal Moose anuncia Sally face 2</h3>
-                <p>Portal Moose anuncia Sally face 2 com imagem de Ashley Campbell</p>
+    <!-- Seção de destaque -->
+    <section aria-labelledby="destaques">
+        <h2 id="destaques">Destaques</h2>
+
+        <article class="card">
+            <h3>Sally Face 2 é anunciado oficialmente após 10 anos</h3>
+            <p>A Portable Moose confirma a sequência direta do clássico indie de terror narrativo.</p>
+            <a href="sallyface2.html">Ler mais</a>
+        </article>
+
+        <!-- Aqui você pode colocar mais 1 ou 2 destaques -->
+    </section>
+
+    <hr>
+
+    <!-- Lista de notícias -->
+    <section aria-labelledby="ultimas-noticias">
+        <h2 id="ultimas-noticias">Últimas notícias</h2>
+
+        <div class="news-grid">
+
+            <!-- CARD 1 -->
+            <article class="card">
+                <h3>Streamer Games 2026 bate recorde de audiência</h3>
+                <p>Evento de Ludwig Ahgren reúne caos, recordes e até prisão de streamer.</p>
+                <a href="streamergames2026.html">Ler mais</a>
             </article>
-        </section>
-    </main>
 
-    <footer>
-        <p>© 2026 My Journal</p>
-    </footer>
+            <!-- CARD 2 -->
+            <article class="card">
+                <h3>GTA 6 chega em novembro cercado por polêmicas</h3>
+                <p>Vazamentos, decisões controversas e expectativas bilionárias cercam o lançamento.</p>
+                <a href="gta6.html">Ler mais</a>
+            </article>
+
+            <!-- CARD 3 -->
+            <article class="card">
+                <h3>Resident Evil ganha reboot “aterrorizante”</h3>
+                <p>Novo filme promete resgatar o terror clássico da franquia.</p>
+                <a href="residentevil.html">Ler mais</a>
+            </article>
+
+            <!-- CARD 4 -->
+            <article class="card">
+                <h3>Papers, Please — Review</h3>
+                <p>Um dos jogos indie mais marcantes da história ganha análise completa.</p>
+                <a href="papersplease.html">Ler mais</a>
+            </article>
+
+            <!-- CARD 5 a 10 — você adiciona depois -->
+        </div>
+    </section>
+
+</main>
+
+<footer>
+    <p>© 2026 My Journal — Todos os direitos reservados</p>
+</footer>
 
 </body>
 </html>
